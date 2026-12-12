@@ -1,0 +1,5 @@
+payment_option_id,request_id,payment_method,payment_amount,number_of_payments,first_payment_date,payment_frequency_days,financing_fee,total_payable_amount
+full_8000,demo_8000,full_payment,8000,1,2026-09-01,0,0,8000
+split_8000,demo_8000,installments,4000,2,2026-09-01,30,0,8000
+full_22000,demo_22000,full_payment,22000,1,2026-09-01,0,0,22000
+split_22000,demo_22000,installments,11000,2,2026-09-01,30,0,22000

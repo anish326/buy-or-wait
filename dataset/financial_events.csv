@@ -1,0 +1,2 @@
+event_id,user_id,event_type,description,category,direction,amount,currency,event_date,settlement_date,status,linked_event_id,flexibility,minimum_allowed_amount
+demo_rent,demo,expense,Rent,rent,debit,10000,INR,2026-09-05,2026-09-05,scheduled,,fixed,10000

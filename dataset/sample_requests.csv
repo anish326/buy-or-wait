@@ -1,0 +1,2 @@
+request_id,user_id,request_date,request_type,requested_amount,desired_completion_date,allows_partial_payment,request_text,amount_safe_to_pay,affordability_status,recommended_payment_method,payment_plan,earliest_date_for_full_payment,spending_changes_needed,decision_explanation
+example,demo,2026-09-01,purchase,1000,2026-09-01,no,Can I buy a keyboard?,1000,affordable_now,full_payment,none,2026-09-01,none,Rent and reserve remain covered.
